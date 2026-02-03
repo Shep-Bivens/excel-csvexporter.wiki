@@ -43,6 +43,13 @@ This fork focuses on:
 
 ---
 
+## Feedback
+
+If you encounter a bug or have a suggestion, please open an issue on GitHub:  
+https://github.com/Shep-Bivens/excel-csvexporter/issues
+
+---
+
 ## Wiki Contents
 
 - [Installation Guide](Installation-Guide)
